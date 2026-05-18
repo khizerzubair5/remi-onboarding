@@ -1,0 +1,29 @@
+{
+  "name": "remi-onboarding",
+  "version": "1.0.0",
+  "description": "Remi onboarding app",
+  "author": "Khizer Zubair",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build:mac": "electron-builder --mac",
+    "build:win": "electron-builder --win"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "electron": "^34.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "build": {
+    "appId": "com.remi.onboarding",
+    "productName": "Remi",
+    "mac": {
+      "category": "public.app-category.education",
+      "target": "dmg"
+    },
+    "win": {
+      "target": "nsis",
+      "artifactName": "Remi-Setup.exe"
+    }
+  }
+}
